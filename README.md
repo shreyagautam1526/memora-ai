@@ -1,3 +1,9 @@
+## Live Demo
+
+Try Memora AI: https://memora-ai-chatbot.streamlit.app/
+
+[GitHub Repository](https://github.com/shreyagautam1526/memora-ai)
+
 # Memora AI — Personal AI Assistant with Long-Term Memory
 
 Memora AI is a personalized AI chatbot built with Streamlit and LangGraph. It maintains conversation history and stores useful user-specific memories across different conversations, allowing the assistant to provide more contextual and personalized responses over time.
@@ -123,8 +129,8 @@ Memory extraction failures do not interrupt the normal chat response.
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd memory-chatbot
+git clone https://github.com/shreyagautam1526/memora-ai.git
+cd memora-ai
 ```
 
 ### 2. Install dependencies
