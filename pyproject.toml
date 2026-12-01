@@ -1,0 +1,32 @@
+[project]
+name = "memory-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "shreyagautam1526", email = "shreyagautam1526@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-google-genai>=4.5.2",
+    "langchain-groq>=1.2.1",
+    "langgraph>=1.2.24",
+    "langgraph-checkpoint-postgres>=3.2.1",
+    "langgraph-checkpoint-sqlite>=3.1.3",
+    "psycopg[binary]>=3.3.9",
+    "python-dotenv>=1.2.4",
+    "streamlit[auth]>=1.67.0",
+]
+
+[project.scripts]
+memory-chatbot = "memory_chatbot:main"
+
+[build-system]
+requires = ["uv_build>=0.12.7,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
